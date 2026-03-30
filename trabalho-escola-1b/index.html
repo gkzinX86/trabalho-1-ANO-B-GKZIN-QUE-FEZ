@@ -1,0 +1,490 @@
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Versos Medievais em Ritmos Atuais • Trabalho Escolar</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&amp;display=swap');
+:root {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--gold: #d4af77;
+}
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* {
+transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+transition-duration: 150ms;
+}
+body {
+font-family: 'Inter', system_ui, sans-serif;
+}
+.title-font {
+font-family: 'Playfair Display', sans-serif;
+}
+.hero-bg {
+background: linear-gradient(90deg, rgba(26, 15, 10, 0.92), rgba(26, 15, 10, 0.85)),
+url('https://picsum.photos/id/1015/2000/1200') center/cover no-repeat;
+background-attachment: fixed;
+}
+.parchment {
+background: linear-gradient(#f8f1e3, #f0e6d2);
+box-shadow: 0 10px 30px -10px rgb(212 175 119);
+}
+.section-header {
+position: relative;
+}
+.section-header::after {
+content: '';
+position: absolute;
+bottom: -6px;
+left: 0;
+width: 80px;
+height: 3px;
+background: var(--gold);
+}
+.video-container {
+position: relative;
+padding-top: 56.25%;
+}
+.video-container iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border-radius: 16px;
+box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
+}
+.nav-link {
+position: relative;
+}
+.nav-link:after {
+content: '';
+position: absolute;
+width: 0;
+height: 2px;
+bottom: -2px;
+left: 0;
+background-color: #d4af77;
+}
+.nav-link:hover:after {
+width: 100%;
+}
+.card-hover:hover {
+transform: translateY(-4px);
+box-shadow: 0 25px 50px -12px rgb(212 175 119 / 0.3);
+}
+</style>
+</head>
+<body class="bg-[#1a0f0a] text-[#f0e6d2]">
+<!-- HEADER / NAVBAR -->
+<nav class="bg-[#1a0f0a] border-b border-[#d4af77]/30 sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-[#d4af77] text-[#1a0f0a] rounded-2xl flex items-center justify-center text-2xl shadow-inner">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🏰
+</div>
+<h1 class="title-font text-2xl font-bold tracking-wider">VERSOS MEDIEVAIS</h1>
+</div>
+<div class="hidden md:flex items-center gap-8 text-sm font-medium">
+<a href="#intro" class="nav-link uppercase">Introdução</a>
+<a href="#parte1" class="nav-link uppercase">Parte 1 • Medievais</a>
+<a href="#parte2" class="nav-link uppercase">Parte 2 • Ritmos Atuais</a>
+<a href="#multimedia" class="nav-link uppercase">Multimídia</a>
+<a href="#conclusao" class="nav-link uppercase">Conclusão</a>
+</div>
+<div class="flex items-center gap-4">
+<a href="https://cantigas.fcsh.unl.pt/" target="_blank"
+class="px-5 py-2.5 bg-[#d4af77] hover:bg-amber-300 text-[#1a0f0a] font-semibold rounded-3xl text-sm flex items-center gap-2 shadow-lg">
+<i class="fa-solid fa-book"></i>
+<span class="hidden sm:inline">Banco de Cantigas</span>
+</a>
+<!-- Mobile menu -->
+<button onclick="toggleMobileMenu()" class="md:hidden text-3xl">
+<i class="fa-solid fa-bars" id="menu-icon"></i>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-[#1a0f0a] border-t border-[#d4af77]/30 px-6 py-6">
+<div class="flex flex-col gap-6 text-center text-lg">
+<a href="#intro" onclick="toggleMobileMenu()" class="py-2">Introdução</a>
+<a href="#parte1" onclick="toggleMobileMenu()" class="py-2">Parte 1 • Versos Medievais</a>
+<a href="#parte2" onclick="toggleMobileMenu()" class="py-2">Parte 2 • Ritmos Atuais</a>
+<a href="#multimedia" onclick="toggleMobileMenu()" class="py-2">Multimídia</a>
+<a href="#conclusao" onclick="toggleMobileMenu()" class="py-2">Conclusão</a>
+</div>
+</div>
+</nav>
+<!-- HERO -->
+<header id="hero" class="hero-bg h-screen flex items-center relative">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<div class="inline-flex items-center gap-3 bg-white/10 backdrop-blur-md px-8 py-3 rounded-3xl text-sm mb-8 border border-[#d4af77]/40">
+<i class="fa-solid fa-feather-pointed"></i>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TRABALHO ESCOLAR DE PORTUGUÊS • 2026
+</div>
+<h1 class="title-font text-7xl md:text-8xl font-bold leading-none mb-6 tracking-tighter">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VERSOS MEDIEVAIS<br>EM RITMOS ATUAIS
+</h1>
+<p class="text-2xl md:text-3xl text-[#d4af77] max-w-2xl mx-auto mb-8">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Parte 1 • A voz dos trovadores<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Parte 2 • O flow de hoje
+</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a href="#parte1"
+class="px-10 py-5 bg-[#d4af77] hover:bg-amber-300 text-[#1a0f0a] font-bold text-xl rounded-3xl flex items-center justify-center gap-3 shadow-2xl">
+<i class="fa-solid fa-scroll"></i>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;EXPLORAR PARTE 1
+</a>
+<a href="#parte2"
+class="px-10 py-5 border-2 border-[#d4af77] hover:bg-white/10 text-[#d4af77] font-bold text-xl rounded-3xl flex items-center justify-center gap-3">
+<i class="fa-solid fa-headphones"></i>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PARTE 2 • RITMOS ATUAIS
+</a>
+</div>
+<div class="mt-16 flex justify-center gap-8 text-xs uppercase tracking-widest">
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-guitar"></i>
+<span>Trovadores • Século XIII</span>
+</div>
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-waveform"></i>
+<span>Hip-Hop • Eletrônica • Folk • 2026</span>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 animate-bounce">
+<i class="fa-solid fa-chevron-down text-4xl text-[#d4af77]"></i>
+</div>
+</div>
+</header>
+<!-- INTRODUÇÃO -->
+<section id="intro" class="max-w-7xl mx-auto px-6 py-24">
+<div class="grid md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-7">
+<span class="uppercase text-[#d4af77] text-sm font-medium tracking-widest">Bem-vindo ao melhor trabalho da sala</span>
+<h2 class="title-font text-5xl font-bold mt-3 leading-none">Da corte de D. Dinis<br>até o beat de hoje</h2>
+<p class="mt-8 text-lg leading-relaxed text-[#e8d9c0]">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A lírica trovadoresca galego-portuguesa (séculos XIII–XIV) é um dos maiores tesouros da nossa literatura.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Trovadores e jograis cantavam versos de amor, saudade e crítica social acompanhados por instrumentos medievais.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Neste trabalho, mostramos como esses versos antigos ganham vida nova quando colocados em ritmos atuais: rap, trap,
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;eletrônica e folk moderno.
+</p>
+<div class="mt-10 flex items-center gap-8 text-sm">
+<div class="flex items-center gap-3">
+<div class="w-px h-10 bg-[#d4af77]"></div>
+<div>
+<strong class="block">Mais de 1.680 cantigas</strong>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;preservadas nos cancioneiros
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-px h-10 bg-[#d4af77]"></div>
+<div>
+<strong class="block">Ritmo + Rima</strong>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= base do flow moderno
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-5 parchment rounded-3xl p-10 text-[#1a0f0a] text-center">
+<i class="fa-solid fa-feather-pointed text-7xl mb-6 opacity-70"></i>
+<blockquote class="italic text-2xl leading-tight">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;“Ai flores, ai flores do verde pino…”<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;— D. Dinis, Rei Trovador
+</blockquote>
+<p class="text-xs mt-8 uppercase opacity-70">O verso que ainda ecoa 700 anos depois</p>
+</div>
+</div>
+</section>
+<!-- PARTE 1 -->
+<section id="parte1" class="bg-[#22180f] py-24">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<span class="px-6 py-2 bg-[#d4af77] text-[#1a0f0a] rounded-full text-sm font-bold">PARTE 1</span>
+<h2 class="title-font text-6xl font-bold mt-4">Versos Medievais<br>— A voz dos trovadores</h2>
+<p class="max-w-md mx-auto mt-6 text-[#d4af77]">Contexto histórico, tipos de cantigas e exemplos originais</p>
+</div>
+<div class="grid lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="card-hover bg-[#2c2119] rounded-3xl p-8">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-3xl font-bold">Contexto Histórico</h3>
+<p class="text-[#d4af77] mt-1">Séculos XIII–XIV • Corte de D. Dinis</p>
+</div>
+<span class="text-6xl opacity-10">🏰</span>
+</div>
+<p class="mt-8 text-[#e8d9c0]">A poesia trovadoresca nasceu na Galiza e em Portugal. Reis, nobres e jograis populares compunham versos que eram cantados nas cortes. D. Dinis, o Rei Trovador, escreveu mais de 130 cantigas!</p>
+<ul class="mt-8 space-y-4 text-sm">
+<li class="flex gap-3"><i class="fa-solid fa-check text-[#d4af77]"></i> Lírica galego-portuguesa</li>
+<li class="flex gap-3"><i class="fa-solid fa-check text-[#d4af77]"></i> Mais de 400 trovadores conhecidos</li>
+<li class="flex gap-3"><i class="fa-solid fa-check text-[#d4af77]"></i> Cancioneiros: Ajuda, Vaticana e da Biblioteca Nacional</li>
+</ul>
+</div>
+<!-- Card 2 -->
+<div class="card-hover bg-[#2c2119] rounded-3xl p-8">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-3xl font-bold">Tipos de Cantigas</h3>
+</div>
+<span class="text-6xl opacity-10">📜</span>
+</div>
+<div class="mt-8 space-y-6">
+<div class="flex gap-4">
+<div class="text-[#d4af77] font-bold w-8">❤️</div>
+<div>
+<strong>Cantigas de Amor</strong>
+<p class="text-sm">O trovador sofre de amor não correspondido.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="text-[#d4af77] font-bold w-8">🌲</div>
+<div>
+<strong>Cantigas de Amigo</strong>
+<p class="text-sm">Voz feminina: a donzela fala com as amigas ou a natureza.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="text-[#d4af77] font-bold w-8">😏</div>
+<div>
+<strong>Cantigas de Escárnio e Maldizer</strong>
+<p class="text-sm">Crítica, humor e sátira social.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="text-[#d4af77] font-bold w-8">🙏</div>
+<div>
+<strong>Cantigas de Santa Maria</strong>
+<p class="text-sm">Louvor à Virgem Maria (Afonso X).</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3: Exemplo + Vídeo -->
+<div class="card-hover bg-[#2c2119] rounded-3xl p-8 flex flex-col">
+<h3 class="text-3xl font-bold">Exemplo Clássico</h3>
+<p class="text-[#d4af77]">Cantiga de Amigo – D. Dinis</p>
+<div class="mt-auto">
+<div class="bg-[#1a0f0a] rounded-2xl p-6 mb-6 font-serif text-sm leading-relaxed">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ai flores, ai flores do verde pino,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;se sabedes novas do meu amigo?<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ai flores do verde pino,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;se sabedes novas do meu amigo?
+</div>
+<div class="video-container mb-6">
+<iframe src="https://www.youtube.com/embed/ZDRx-F1qHt0"
+title="Ai flores do verde pino - D. Dinis"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen></iframe>
+</div>
+<p class="text-xs text-[#d4af77] flex items-center gap-2">
+<i class="fa-solid fa-music"></i>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Interpretação tradicional com legendas em português
+</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- PARTE 2 -->
+<section id="parte2" class="py-24 max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<span class="px-6 py-2 bg-[#d4af77] text-[#1a0f0a] rounded-full text-sm font-bold">PARTE 2</span>
+<h2 class="title-font text-6xl font-bold mt-4">Versos Medievais<br>em Ritmos Atuais</h2>
+<p class="max-w-md mx-auto mt-6">Como a métrica antiga vira flow moderno</p>
+</div>
+<div class="grid md:grid-cols-12 gap-12">
+<div class="md:col-span-7">
+<div class="parchment text-[#1a0f0a] p-10 rounded-3xl">
+<h3 class="text-4xl font-bold mb-6">A ponte entre séculos</h3>
+<p class="leading-relaxed">As cantigas medievais usavam <strong>ritmo silábico</strong>, rima rica e refrão repetitivo — exatamente como o <strong>flow do rap</strong> e o <strong>hook</strong> das músicas atuais.</p>
+<div class="mt-10 grid grid-cols-2 gap-8">
+<div>
+<strong class="block text-sm uppercase mb-2">Medieval</strong>
+<ul class="space-y-3 text-sm">
+<li class="flex items-center gap-2">• Cobras (estrofes) com métrica fixa</li>
+<li class="flex items-center gap-2">• Refrão (estribilho) que todos cantam</li>
+<li class="flex items-center gap-2">• Rima consoante perfeita</li>
+<li class="flex items-center gap-2">• Instrumentos: viola, adufe, flauta</li>
+</ul>
+</div>
+<div>
+<strong class="block text-sm uppercase mb-2 text-amber-700">Atual</strong>
+<ul class="space-y-3 text-sm">
+<li class="flex items-center gap-2">• Beat 4/4 + flow silábico</li>
+<li class="flex items-center gap-2">• Hook que gruda na cabeça</li>
+<li class="flex items-center gap-2">• Rima interna e multissilábica</li>
+<li class="flex items-center gap-2">• Beatmaker, 808, synths</li>
+</ul>
+</div>
+</div>
+<p class="mt-10 text-center text-xs italic">“O verso medieval já era trap antes do trap existir.”</p>
+</div>
+</div>
+<div class="md:col-span-5">
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/UPiQd2b8xyQ"
+title="Músicas Atuais e a Literatura Medieval"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen></iframe>
+</div>
+<p class="text-xs mt-4 text-[#d4af77]">Vídeo que conecta diretamente a poesia medieval com a música contemporânea portuguesa</p>
+</div>
+</div>
+<!-- Exemplo moderno -->
+<div class="mt-20 border border-[#d4af77]/30 rounded-3xl p-10">
+<h3 class="text-center text-3xl font-bold mb-8">Exemplo de recriação moderna</h3>
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<p class="text-lg">Grupos como Gaiteiros de Lisboa e artistas independentes recriam as cantigas com gaita-de-foles, percussão eletrônica e até beats de hip-hop. A estrutura poética continua intacta, mas o som é 100% atual.</p>
+<a href="https://www.youtube.com/watch?v=IWvGX-KHBY8" target="_blank"
+class="inline-flex items-center gap-3 mt-6 text-[#d4af77] hover:text-amber-300">
+<i class="fa-solid fa-play-circle text-4xl"></i>
+<span class="font-medium">Ouvir “A Devota da Ermida” – versão folk moderna</span>
+</a>
+</div>
+<div class="bg-[#1a0f0a] rounded-3xl p-8 text-center">
+<i class="fa-solid fa-waveform text-8xl text-[#d4af77] mb-6 animate-pulse"></i>
+<p class="text-xl">Ritmo medieval + beat moderno = emoção eterna</p>
+</div>
+</div>
+</div>
+</section>
+<!-- MULTIMÍDIA -->
+<section id="multimedia" class="bg-[#22180f] py-24">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-center title-font text-5xl font-bold mb-4">Galeria Multimídia</h2>
+<p class="text-center text-[#d4af77] mb-16">Ouça, veja e sinta a fusão de épocas</p>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Vídeo 1 -->
+<div class="bg-[#2c2119] rounded-3xl overflow-hidden">
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/PgWAbpzBf6M"
+title="A do mui bom parecer - Cantiga de Amigo"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen></iframe>
+</div>
+<div class="p-6">
+<p class="font-medium">“A do mui bom parecer” • Cantiga de Amigo</p>
+<p class="text-xs text-[#d4af77]">Clássico medieval com legendas e tradução</p>
+</div>
+</div>
+<!-- Vídeo 2 -->
+<div class="bg-[#2c2119] rounded-3xl overflow-hidden">
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/qk2oodQMNt8"
+title="María a Balteira - Cantiga de Escárnio"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen></iframe>
+</div>
+<div class="p-6">
+<p class="font-medium">“María a Balteira” • Cantiga de Escárnio e Maldizer</p>
+<p class="text-xs text-[#d4af77]">Humor medieval em ritmo trovadoresco</p>
+</div>
+</div>
+<!-- Vídeo 3 -->
+<div class="bg-[#2c2119] rounded-3xl overflow-hidden">
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/rGnb8FMqoeA"
+title="Estes meus olhos - Cantiga de Amor"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen></iframe>
+</div>
+<div class="p-6">
+<p class="font-medium">“Estes meus olhos” • Cantiga de Amor</p>
+<p class="text-xs text-[#d4af77]">Emoção pura com performance moderna</p>
+</div>
+</div>
+</div>
+<div class="text-center mt-12">
+<a href="https://www.youtube.com/playlist?list=PLKiYGofX-sTi7jh4PFEz4P7na0We8YHL2" target="_blank"
+class="inline-flex items-center text-[#d4af77] hover:text-amber-300 text-lg">
+<span class="underline">Ver playlist completa de Cantigas Medievais</span>
+<i class="fa-solid fa-arrow-right ml-3"></i>
+</a>
+</div>
+</div>
+</section>
+<!-- CONCLUSÃO -->
+<section id="conclusao" class="max-w-7xl mx-auto px-6 py-24 text-center">
+<div class="max-w-2xl mx-auto">
+<h2 class="title-font text-6xl font-bold">Conclusão</h2>
+<p class="mt-10 text-2xl leading-tight">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os versos medievais não envelheceram. Eles simplesmente esperavam o beat certo para voltar a dançar.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Da corte para o palco, da viola medieval para o 808 — a poesia portuguesa continua viva, rimando e pulsando no coração do povo.
+</p>
+<div class="mt-16 inline-flex items-center justify-center gap-8 text-[#d4af77]">
+<div class="text-center">
+<i class="fa-solid fa-scroll text-5xl"></i>
+<p class="text-sm mt-2">Passado preservado</p>
+</div>
+<div class="h-px w-16 bg-[#d4af77]"></div>
+<div class="text-center">
+<i class="fa-solid fa-waveform text-5xl"></i>
+<p class="text-sm mt-2">Futuro reinventado</p>
+</div>
+</div>
+<p class="mt-16 text-sm opacity-70">FEITO PELO AUGUSTOOOOOOOOO!</p>
+</div>
+</section>
+<!-- REFERÊNCIAS -->
+<footer class="bg-[#0f0a05] py-12 border-t border-[#d4af77]/20">
+<div class="max-w-7xl mx-auto px-6">
+<h3 class="text-[#d4af77] uppercase text-sm mb-6">Referências e Fontes</h3>
+<div class="grid md:grid-cols-2 gap-y-6 text-xs">
+<div>
+<a href="https://cantigas.fcsh.unl.pt/" target="_blank" class="flex items-center gap-3 hover:text-[#d4af77]">
+<i class="fa-solid fa-link"></i>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Base de Dados Cantigas Medievais Galego-Portuguesas – FCSH/NOVA
+</a>
+</div>
+<div>
+<a href="https://www.youtube.com/watch?v=ZDRx-F1qHt0" target="_blank" class="flex items-center gap-3 hover:text-[#d4af77]">
+<i class="fa-solid fa-link"></i>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;“Ai flores do verde pino” – Iniciativa Condor
+</a>
+</div>
+<div>
+<a href="https://www.youtube.com/watch?v=UPiQd2b8xyQ" target="_blank" class="flex items-center gap-3 hover:text-[#d4af77]">
+<i class="fa-solid fa-link"></i>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Músicas Atuais e a Literatura Medieval – Stella Campelo Senna
+</a>
+</div>
+<div>
+<a href="https://www.youtube.com/watch?v=PgWAbpzBf6M" target="_blank" class="flex items-center gap-3 hover:text-[#d4af77]">
+<i class="fa-solid fa-link"></i>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Moura Encantada – Cantigas com legendas e tradução
+</a>
+</div>
+</div>
+<div class="text-center text-[10px] mt-12 opacity-50">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Trabalho escolar de Português • Criado especialmente para impressionar a sala inteira • Augusto é o melhor programer da escola.
+</div>
+</div>
+</footer>
+<script>
+// Tailwind script already loaded
+function toggleMobileMenu() {
+const menu = document.getElementById('mobile-menu')
+const icon = document.getElementById('menu-icon')
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;menu.classList.toggle('hidden')
+if (menu.classList.contains('hidden')) {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;icon.classList.replace('fa-xmark', 'fa-bars')
+} else {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;icon.classList.replace('fa-bars', 'fa-xmark')
+}
+}
+// Smooth scroll
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;anchor.addEventListener('click', function (e) {
+const target = document.querySelector(this.getAttribute('href'))
+if (target) {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.preventDefault()
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;target.scrollIntoView({ behavior: 'smooth' })
+}
+})
+})
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;console.log('%c✅ Trabalho pronto! É o melhor da sala garantido!', 'color:#d4af77; font-family:monospace')
+</script>
+</body>
+</html>
